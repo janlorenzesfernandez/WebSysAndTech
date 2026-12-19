@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+body {
+ font-family: Arial, sans-serif;
+ line-height: 1.5;
+ color: #2b2d41;
+ background-color: #f3f5fb;
+ margin: 0;
+}
+
+header {
+    background-color: #000000;
+    padding: 10px;
+}
+
+h1, h2 {
+    color: #384CFF;
+    size: 12px;
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 700px;
+    margin: 24px auto; /* centre the content */
+    padding: 0 16px;
+
+}
+section {
+    background-color: #ffffff;
+    border: 1px solid #d8dbec;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+img { max-width: 100%; height: auto; }
+
+label { display: block; margin-top: 12px; }
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #8a8fa8;
+    border-radius: 4px;
+}
+
+fieldset label { display: inline-block; margin-right: 16px; }
+
+nav {
+    display: flex;
+    gap: 25px; /* even space between links */
+    align-items: center;
+    justify-content: left;
+}
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover { text-decoration: underline; }
+
+a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 3px solid #d9620a; /* keep focus visible! */
+    outline-offset: 2px;
+}
+
+section { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06); }
